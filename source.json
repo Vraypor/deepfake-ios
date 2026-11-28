@@ -21,12 +21,20 @@
           "NSLocalNetworkUsageDescription": "Riff syncs your library with Riff on your computer over Wi-Fi."
         }
       },
-      "version": "0.1.62",
-      "versionDate": "2026-11-26T18:58:30.058Z",
-      "versionDescription": "Top moments, and a different upload\n• Top moments, in the player's ••• menu: mark the part of a song you like; it shows as a heart on the time bar and you can jump straight to it\n• Play a different upload, in a song's menu: when the wrong video plays, pick another upload of it; it stays picked everywhere the song is saved\n\nBuilt from 5f6a484.",
-      "downloadURL": "https://github.com/Vraypor/deepfake-ios/releases/download/v0.1.62/Riff.ipa",
-      "size": 4047132,
+      "version": "0.1.63",
+      "versionDate": "2026-11-28T23:03:26.926Z",
+      "versionDescription": "SoundCloud artists and albums\n• SoundCloud search has the Songs, Artists and Albums filters too, with albums and EPs you can open and play in order\n• Tapping a SoundCloud song's artist (in the player, or Go to artist in its menu) opens their SoundCloud page: popular songs, albums and EPs, and every upload\n\nBuilt from e8d2882.",
+      "downloadURL": "https://github.com/Vraypor/deepfake-ios/releases/download/v0.1.63/Riff.ipa",
+      "size": 4048006,
       "versions": [
+        {
+          "version": "0.1.63",
+          "buildVersion": "63",
+          "date": "2026-11-28T23:03:26.926Z",
+          "downloadURL": "https://github.com/Vraypor/deepfake-ios/releases/download/v0.1.63/Riff.ipa",
+          "size": 4048006,
+          "localizedDescription": "SoundCloud artists and albums\n• SoundCloud search has the Songs, Artists and Albums filters too, with albums and EPs you can open and play in order\n• Tapping a SoundCloud song's artist (in the player, or Go to artist in its menu) opens their SoundCloud page: popular songs, albums and EPs, and every upload\n\nBuilt from e8d2882."
+        },
         {
           "version": "0.1.62",
           "buildVersion": "62",
