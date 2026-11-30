@@ -21,12 +21,20 @@
           "NSLocalNetworkUsageDescription": "Riff syncs your library with Riff on your computer over Wi-Fi."
         }
       },
-      "version": "0.1.66",
-      "versionDate": "2026-11-30T21:28:10.366Z",
-      "versionDescription": "Your lyrics, names and covers, everywhere\n• Lyrics you write or time for a song show on your computer too, and the computer's on this phone\n• A song you rename is renamed everywhere, and a cover you change goes to your other devices\n• Opening the app picks up where you left off on your computer, even when it's closed or far away\n• All through your deepfake account: sign in on both, under Settings, Integrations\n\nBuilt from e275273.",
-      "downloadURL": "https://github.com/Vraypor/deepfake-ios/releases/download/v0.1.66/Riff.ipa",
-      "size": 4055909,
+      "version": "0.1.67",
+      "versionDate": "2026-11-30T22:40:05.690Z",
+      "versionDescription": "Everything else, everywhere\n• Artists you follow, recently played, sound presets, Top Moments and the songs you skip in My Wave are the same here and on your computer\n• Your headphone EQ and the sound you have on sync too (on the computer, with Keep sound settings on)\n• Your imported Spotify and Last.fm history comes from your computer through your account, not only over Wi-Fi\n• Recent searches follow you to your other phones\n\nBuilt from 75427ce.",
+      "downloadURL": "https://github.com/Vraypor/deepfake-ios/releases/download/v0.1.67/Riff.ipa",
+      "size": 4057975,
       "versions": [
+        {
+          "version": "0.1.67",
+          "buildVersion": "67",
+          "date": "2026-11-30T22:40:05.690Z",
+          "downloadURL": "https://github.com/Vraypor/deepfake-ios/releases/download/v0.1.67/Riff.ipa",
+          "size": 4057975,
+          "localizedDescription": "Everything else, everywhere\n• Artists you follow, recently played, sound presets, Top Moments and the songs you skip in My Wave are the same here and on your computer\n• Your headphone EQ and the sound you have on sync too (on the computer, with Keep sound settings on)\n• Your imported Spotify and Last.fm history comes from your computer through your account, not only over Wi-Fi\n• Recent searches follow you to your other phones\n\nBuilt from 75427ce."
+        },
         {
           "version": "0.1.66",
           "buildVersion": "66",
@@ -98,14 +106,6 @@
           "downloadURL": "https://github.com/Vraypor/deepfake-ios/releases/download/v0.1.57/Riff.ipa",
           "size": 4035946,
           "localizedDescription": "Motion is back\n• The player, queue and lyrics slide up again, and screens fade in as they open\n• The queue scrolls up and down only; it no longer slides sideways under your thumb\n• The part of a song that has played shows bright on the progress bar\n• Tapping a search bar lights the whole bar\n\nBuilt from f6c3ac0."
-        },
-        {
-          "version": "0.1.56",
-          "buildVersion": "56",
-          "date": "2026-11-16T20:55:06.223Z",
-          "downloadURL": "https://github.com/Vraypor/deepfake-ios/releases/download/v0.1.56/Riff.ipa",
-          "size": 4035586,
-          "localizedDescription": "Tapping the lock screen player opens deepfake\n• deepfake now has the app id FlareStore's certificate is made for, so the lock screen and Control Center player open it when tapped\n• It installs as a new app: sync with your computer first, pair again in the new one, then delete the old one\n\nBuilt from c265956."
         }
       ]
     }
