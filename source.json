@@ -21,12 +21,20 @@
           "NSLocalNetworkUsageDescription": "Riff syncs your library with Riff on your computer over Wi-Fi."
         }
       },
-      "version": "0.1.65",
-      "versionDate": "2026-11-30T21:20:48.514Z",
-      "versionDescription": "Your playlists, plays and settings, everywhere\n• Signed in to your deepfake account, your playlists, with their folders and the order of their songs, are the same here and on your computer, from anywhere\n• Plays count once on both, so Stats agree; your settings, the songs you keep out, and the songs pinned to Home sync too\n• Each device keeps its own font size, corners, transparency and the EQ it has on\n• Sign in on the computer first, then here: playlists with the same name become one\n\nBuilt from f715bf8.",
-      "downloadURL": "https://github.com/Vraypor/deepfake-ios/releases/download/v0.1.65/Riff.ipa",
-      "size": 4054224,
+      "version": "0.1.66",
+      "versionDate": "2026-11-30T21:28:10.366Z",
+      "versionDescription": "Your lyrics, names and covers, everywhere\n• Lyrics you write or time for a song show on your computer too, and the computer's on this phone\n• A song you rename is renamed everywhere, and a cover you change goes to your other devices\n• Opening the app picks up where you left off on your computer, even when it's closed or far away\n• All through your deepfake account: sign in on both, under Settings, Integrations\n\nBuilt from e275273.",
+      "downloadURL": "https://github.com/Vraypor/deepfake-ios/releases/download/v0.1.66/Riff.ipa",
+      "size": 4055909,
       "versions": [
+        {
+          "version": "0.1.66",
+          "buildVersion": "66",
+          "date": "2026-11-30T21:28:10.366Z",
+          "downloadURL": "https://github.com/Vraypor/deepfake-ios/releases/download/v0.1.66/Riff.ipa",
+          "size": 4055909,
+          "localizedDescription": "Your lyrics, names and covers, everywhere\n• Lyrics you write or time for a song show on your computer too, and the computer's on this phone\n• A song you rename is renamed everywhere, and a cover you change goes to your other devices\n• Opening the app picks up where you left off on your computer, even when it's closed or far away\n• All through your deepfake account: sign in on both, under Settings, Integrations\n\nBuilt from e275273."
+        },
         {
           "version": "0.1.65",
           "buildVersion": "65",
