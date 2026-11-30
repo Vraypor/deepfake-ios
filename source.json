@@ -21,12 +21,20 @@
           "NSLocalNetworkUsageDescription": "Riff syncs your library with Riff on your computer over Wi-Fi."
         }
       },
-      "version": "0.1.64",
-      "versionDate": "2026-11-28T23:14:48.340Z",
-      "versionDescription": "Lyrics from SoundCloud\n• A SoundCloud song whose artist put its lyrics in the description (like lucille's) shows them in Lyrics, marked \"Lyrics from SoundCloud\"\n• They're plain, not timed; timed lyrics from elsewhere still come first when a song has them\n\nBuilt from a9540c1.",
-      "downloadURL": "https://github.com/Vraypor/deepfake-ios/releases/download/v0.1.64/Riff.ipa",
-      "size": 4048769,
+      "version": "0.1.65",
+      "versionDate": "2026-11-30T21:20:48.514Z",
+      "versionDescription": "Your playlists, plays and settings, everywhere\n• Signed in to your deepfake account, your playlists, with their folders and the order of their songs, are the same here and on your computer, from anywhere\n• Plays count once on both, so Stats agree; your settings, the songs you keep out, and the songs pinned to Home sync too\n• Each device keeps its own font size, corners, transparency and the EQ it has on\n• Sign in on the computer first, then here: playlists with the same name become one\n\nBuilt from f715bf8.",
+      "downloadURL": "https://github.com/Vraypor/deepfake-ios/releases/download/v0.1.65/Riff.ipa",
+      "size": 4054224,
       "versions": [
+        {
+          "version": "0.1.65",
+          "buildVersion": "65",
+          "date": "2026-11-30T21:20:48.514Z",
+          "downloadURL": "https://github.com/Vraypor/deepfake-ios/releases/download/v0.1.65/Riff.ipa",
+          "size": 4054224,
+          "localizedDescription": "Your playlists, plays and settings, everywhere\n• Signed in to your deepfake account, your playlists, with their folders and the order of their songs, are the same here and on your computer, from anywhere\n• Plays count once on both, so Stats agree; your settings, the songs you keep out, and the songs pinned to Home sync too\n• Each device keeps its own font size, corners, transparency and the EQ it has on\n• Sign in on the computer first, then here: playlists with the same name become one\n\nBuilt from f715bf8."
+        },
         {
           "version": "0.1.64",
           "buildVersion": "64",
