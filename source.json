@@ -21,12 +21,20 @@
           "NSLocalNetworkUsageDescription": "Riff syncs your library with Riff on your computer over Wi-Fi."
         }
       },
-      "version": "0.1.75",
-      "versionDate": "2026-12-27T00:13:48.899Z",
-      "versionDescription": "Soft, a new design\n• Soft from the computer is on the phone: see-through panels over a background that moves in the colors of the song playing. Pick it in Settings, Interface, App design\n• In Soft, small phones show the whole cover in the player\n\nBuilt from 02f34ef.",
-      "downloadURL": "https://github.com/Vraypor/deepfake-ios/releases/download/v0.1.75/Riff.ipa",
-      "size": 4110365,
+      "version": "0.1.76",
+      "versionDate": "2026-12-27T00:41:25.243Z",
+      "versionDescription": "Soft's new player\n• In Soft, the cover fills the top of the player and fades into the colors of the song\n• A thin line to seek with instead of the wave, and a round play button\n\nBuilt from 698ba05.",
+      "downloadURL": "https://github.com/Vraypor/deepfake-ios/releases/download/v0.1.76/Riff.ipa",
+      "size": 4110829,
       "versions": [
+        {
+          "version": "0.1.76",
+          "buildVersion": "76",
+          "date": "2026-12-27T00:41:25.243Z",
+          "downloadURL": "https://github.com/Vraypor/deepfake-ios/releases/download/v0.1.76/Riff.ipa",
+          "size": 4110829,
+          "localizedDescription": "Soft's new player\n• In Soft, the cover fills the top of the player and fades into the colors of the song\n• A thin line to seek with instead of the wave, and a round play button\n\nBuilt from 698ba05."
+        },
         {
           "version": "0.1.75",
           "buildVersion": "75",
@@ -98,14 +106,6 @@
           "downloadURL": "https://github.com/Vraypor/deepfake-ios/releases/download/v0.1.67/Riff.ipa",
           "size": 4057975,
           "localizedDescription": "Everything else, everywhere\n• Artists you follow, recently played, sound presets, Top Moments and the songs you skip in My Wave are the same here and on your computer\n• Your headphone EQ and the sound you have on sync too (on the computer, with Keep sound settings on)\n• Your imported Spotify and Last.fm history comes from your computer through your account, not only over Wi-Fi\n• Recent searches follow you to your other phones\n\nBuilt from 75427ce."
-        },
-        {
-          "version": "0.1.66",
-          "buildVersion": "66",
-          "date": "2026-11-30T21:28:10.366Z",
-          "downloadURL": "https://github.com/Vraypor/deepfake-ios/releases/download/v0.1.66/Riff.ipa",
-          "size": 4055909,
-          "localizedDescription": "Your lyrics, names and covers, everywhere\n• Lyrics you write or time for a song show on your computer too, and the computer's on this phone\n• A song you rename is renamed everywhere, and a cover you change goes to your other devices\n• Opening the app picks up where you left off on your computer, even when it's closed or far away\n• All through your deepfake account: sign in on both, under Settings, Integrations\n\nBuilt from e275273."
         }
       ]
     }
