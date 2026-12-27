@@ -21,12 +21,20 @@
           "NSLocalNetworkUsageDescription": "Riff syncs your library with Riff on your computer over Wi-Fi."
         }
       },
-      "version": "0.1.74",
-      "versionDate": "2026-12-26T20:02:10.618Z",
-      "versionDescription": "Songs that keep playing\n• Songs no longer fail with \"unknown error\" until you restart: YouTube was cutting some sessions off partway, and the app now notices and starts a new one\n• Songs YouTube won't play, like age-restricted ones, play from SoundCloud when they're there, as on the computer\n• When a song does fail, it says which one and why\n• Losing your connection no longer runs through the queue: it plays on once you are back online, or plays your next download\n• After 4 songs in a row fail, playback stops instead of skipping through everything\n\nBuilt from d1de0d2.",
-      "downloadURL": "https://github.com/Vraypor/deepfake-ios/releases/download/v0.1.74/Riff.ipa",
-      "size": 4106302,
+      "version": "0.1.75",
+      "versionDate": "2026-12-27T00:13:48.899Z",
+      "versionDescription": "Soft, a new design\n• Soft from the computer is on the phone: see-through panels over a background that moves in the colors of the song playing. Pick it in Settings, Interface, App design\n• In Soft, small phones show the whole cover in the player\n\nBuilt from 02f34ef.",
+      "downloadURL": "https://github.com/Vraypor/deepfake-ios/releases/download/v0.1.75/Riff.ipa",
+      "size": 4110365,
       "versions": [
+        {
+          "version": "0.1.75",
+          "buildVersion": "75",
+          "date": "2026-12-27T00:13:48.899Z",
+          "downloadURL": "https://github.com/Vraypor/deepfake-ios/releases/download/v0.1.75/Riff.ipa",
+          "size": 4110365,
+          "localizedDescription": "Soft, a new design\n• Soft from the computer is on the phone: see-through panels over a background that moves in the colors of the song playing. Pick it in Settings, Interface, App design\n• In Soft, small phones show the whole cover in the player\n\nBuilt from 02f34ef."
+        },
         {
           "version": "0.1.74",
           "buildVersion": "74",
@@ -98,14 +106,6 @@
           "downloadURL": "https://github.com/Vraypor/deepfake-ios/releases/download/v0.1.66/Riff.ipa",
           "size": 4055909,
           "localizedDescription": "Your lyrics, names and covers, everywhere\n• Lyrics you write or time for a song show on your computer too, and the computer's on this phone\n• A song you rename is renamed everywhere, and a cover you change goes to your other devices\n• Opening the app picks up where you left off on your computer, even when it's closed or far away\n• All through your deepfake account: sign in on both, under Settings, Integrations\n\nBuilt from e275273."
-        },
-        {
-          "version": "0.1.65",
-          "buildVersion": "65",
-          "date": "2026-11-30T21:20:48.514Z",
-          "downloadURL": "https://github.com/Vraypor/deepfake-ios/releases/download/v0.1.65/Riff.ipa",
-          "size": 4054224,
-          "localizedDescription": "Your playlists, plays and settings, everywhere\n• Signed in to your deepfake account, your playlists, with their folders and the order of their songs, are the same here and on your computer, from anywhere\n• Plays count once on both, so Stats agree; your settings, the songs you keep out, and the songs pinned to Home sync too\n• Each device keeps its own font size, corners, transparency and the EQ it has on\n• Sign in on the computer first, then here: playlists with the same name become one\n\nBuilt from f715bf8."
         }
       ]
     }
