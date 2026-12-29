@@ -22,12 +22,21 @@
           "NSPhotoLibraryAddUsageDescription": "deepfake saves the story videos you make to your photos."
         }
       },
-      "version": "0.3.25",
-      "versionDate": "2026-12-29T05:56:38.961Z",
-      "versionDescription": "deepfake, rebuilt in Rust\n• Same look, new app underneath\n• Your library, downloads and sign-in come along the first time it opens\n• Install it over the app you have, don't delete that one first\n\nBuilt from 59d4848.",
-      "downloadURL": "https://github.com/Vraypor/deepfake-ios/releases/download/v0.3.25/Riff.ipa",
-      "size": 8875393,
+      "version": "0.3.26",
+      "versionDate": "2026-12-29T07:21:13.060Z",
+      "versionDescription": "See which duplicates go before they are removed, and keep the ones you want\n\nBuilt from a63f1c4.",
+      "downloadURL": "https://github.com/Vraypor/deepfake-ios/releases/download/v0.3.26/Riff.ipa",
+      "size": 8911603,
       "versions": [
+        {
+          "version": "0.3.26",
+          "buildVersion": "26",
+          "date": "2026-12-29T07:21:13.060Z",
+          "downloadURL": "https://github.com/Vraypor/deepfake-ios/releases/download/v0.3.26/Riff.ipa",
+          "size": 8911603,
+          "localizedDescription": "See which duplicates go before they are removed, and keep the ones you want\n\nBuilt from a63f1c4.",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "0.3.25",
           "buildVersion": "25",
@@ -100,14 +109,6 @@
           "downloadURL": "https://github.com/Vraypor/deepfake-ios/releases/download/v0.1.70/Riff.ipa",
           "size": 4058639,
           "localizedDescription": "Shuffle starts anywhere\n• With shuffle on, Play on a playlist, album or mix starts on a random song instead of the first\n\nBuilt from aa018bc."
-        },
-        {
-          "version": "0.1.69",
-          "buildVersion": "69",
-          "date": "2026-11-30T23:01:58.328Z",
-          "downloadURL": "https://github.com/Vraypor/deepfake-ios/releases/download/v0.1.69/Riff.ipa",
-          "size": 4058514,
-          "localizedDescription": "Imported history, both ways\n• Spotify history you import on this phone now reaches your computer too, and the computer's reaches here, counted once\n\nBuilt from 8ef83ab."
         }
       ]
     }
