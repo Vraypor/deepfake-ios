@@ -24,7 +24,7 @@
       },
       "version": "0.3.25",
       "versionDate": "2026-12-29T05:56:38.961Z",
-      "versionDescription": "deepfake, rebuilt in Rust\n• Same look, opens and scrolls faster\n• Your library, downloads and sign-in come along the first time it opens\n• Install it over the app you have, don't delete that one first\n\nBuilt from 59d4848.",
+      "versionDescription": "deepfake, rebuilt in Rust\n• Same look, new app underneath\n• Your library, downloads and sign-in come along the first time it opens\n• Install it over the app you have, don't delete that one first\n\nBuilt from 59d4848.",
       "downloadURL": "https://github.com/Vraypor/deepfake-ios/releases/download/v0.3.25/Riff.ipa",
       "size": 8875393,
       "versions": [
@@ -34,7 +34,7 @@
           "date": "2026-12-29T05:56:38.961Z",
           "downloadURL": "https://github.com/Vraypor/deepfake-ios/releases/download/v0.3.25/Riff.ipa",
           "size": 8875393,
-          "localizedDescription": "deepfake, rebuilt in Rust\n• Same look, opens and scrolls faster\n• Your library, downloads and sign-in come along the first time it opens\n• Install it over the app you have, don't delete that one first\n\nBuilt from 59d4848.",
+          "localizedDescription": "deepfake, rebuilt in Rust\n• Same look, new app underneath\n• Your library, downloads and sign-in come along the first time it opens\n• Install it over the app you have, don't delete that one first\n\nBuilt from 59d4848.",
           "minOSVersion": "16.0"
         },
         {
