@@ -22,12 +22,21 @@
           "NSPhotoLibraryAddUsageDescription": "deepfake saves the story videos you make to your photos."
         }
       },
-      "version": "0.3.26",
-      "versionDate": "2026-12-29T07:21:13.060Z",
-      "versionDescription": "See which duplicates go before they are removed, and keep the ones you want\n\nBuilt from a63f1c4.",
-      "downloadURL": "https://github.com/Vraypor/deepfake-ios/releases/download/v0.3.26/Riff.ipa",
-      "size": 8911603,
+      "version": "0.3.27",
+      "versionDate": "2026-12-29T20:26:01.765Z",
+      "versionDescription": "The background now follows black, grey and white covers instead of turning blue.\n\nBuilt from 8db9ba8.",
+      "downloadURL": "https://github.com/Vraypor/deepfake-ios/releases/download/v0.3.27/Riff.ipa",
+      "size": 8912583,
       "versions": [
+        {
+          "version": "0.3.27",
+          "buildVersion": "27",
+          "date": "2026-12-29T20:26:01.765Z",
+          "downloadURL": "https://github.com/Vraypor/deepfake-ios/releases/download/v0.3.27/Riff.ipa",
+          "size": 8912583,
+          "localizedDescription": "The background now follows black, grey and white covers instead of turning blue.\n\nBuilt from 8db9ba8.",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "0.3.26",
           "buildVersion": "26",
@@ -101,14 +110,6 @@
           "downloadURL": "https://github.com/Vraypor/deepfake-ios/releases/download/v0.1.71/Riff.ipa",
           "size": 4058917,
           "localizedDescription": "AI lyrics from your computer\n• Lyrics your computer makes or syncs with AI show up here too, lighting up word by word\n• Long lyrics from your account no longer get cut off\n\nBuilt from f5c5b2e."
-        },
-        {
-          "version": "0.1.70",
-          "buildVersion": "70",
-          "date": "2026-12-01T03:05:26.266Z",
-          "downloadURL": "https://github.com/Vraypor/deepfake-ios/releases/download/v0.1.70/Riff.ipa",
-          "size": 4058639,
-          "localizedDescription": "Shuffle starts anywhere\n• With shuffle on, Play on a playlist, album or mix starts on a random song instead of the first\n\nBuilt from aa018bc."
         }
       ]
     }
