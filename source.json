@@ -22,12 +22,21 @@
           "NSPhotoLibraryAddUsageDescription": "deepfake saves the story videos you make to your photos."
         }
       },
-      "version": "0.3.27",
-      "versionDate": "2026-12-29T20:26:01.765Z",
-      "versionDescription": "The background now follows black, grey and white covers instead of turning blue.\n\nBuilt from 8db9ba8.",
-      "downloadURL": "https://github.com/Vraypor/deepfake-ios/releases/download/v0.3.27/Riff.ipa",
-      "size": 8912583,
+      "version": "0.3.28",
+      "versionDate": "2027-01-01T07:57:05.288Z",
+      "versionDescription": "The app has its icon on the home screen again.\n\nBuilt from 347fac8.",
+      "downloadURL": "https://github.com/Vraypor/deepfake-ios/releases/download/v0.3.28/Riff.ipa",
+      "size": 8912588,
       "versions": [
+        {
+          "version": "0.3.28",
+          "buildVersion": "28",
+          "date": "2027-01-01T07:57:05.288Z",
+          "downloadURL": "https://github.com/Vraypor/deepfake-ios/releases/download/v0.3.28/Riff.ipa",
+          "size": 8912588,
+          "localizedDescription": "The app has its icon on the home screen again.\n\nBuilt from 347fac8.",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "0.3.27",
           "buildVersion": "27",
@@ -102,14 +111,6 @@
           "downloadURL": "https://github.com/Vraypor/deepfake-ios/releases/download/v0.1.72/Riff.ipa",
           "size": 4059233,
           "localizedDescription": "Lighter syncing\n• Changes from your computer arrive live again, while using far less of your account’s data\n• If a live update is missed, the app catches up on its own within 10 minutes\n\nBuilt from 9c71072."
-        },
-        {
-          "version": "0.1.71",
-          "buildVersion": "71",
-          "date": "2026-12-02T22:29:50.451Z",
-          "downloadURL": "https://github.com/Vraypor/deepfake-ios/releases/download/v0.1.71/Riff.ipa",
-          "size": 4058917,
-          "localizedDescription": "AI lyrics from your computer\n• Lyrics your computer makes or syncs with AI show up here too, lighting up word by word\n• Long lyrics from your account no longer get cut off\n\nBuilt from f5c5b2e."
         }
       ]
     }
